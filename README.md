@@ -84,7 +84,7 @@ You can find the migration files in the `supabase/migrations` folder.
 ```bash
 npm run dev
 ```
-Open [http://localhost:8080](http://localhost:8080) to view the app.
+Open http://52.91.1.220:5001 to view the app.
 
 ## 🔒 Authentication & Admin Access
 The app uses Supabase Auth. To access the Admin Dashboard:
