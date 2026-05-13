@@ -1,0 +1,6 @@
+crewai
+langchain_openai
+chromadb
+python-dotenv
+pydantic
+requests
